@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="es" class="sin-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vitrina Digital · Tu negocio de barrio, también en internet</title>
+  <meta name="description" content="Creamos la web de tu negocio y te ayudamos a aparecer en Google para que tus clientes puedan encontrarte, visitarte o escribirte.">
+  <meta name="theme-color" content="#F1E9DE">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/escaparate.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#servicios">Saltar a los servicios</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#inicio" aria-label="Vitrina Digital, ir al inicio">
+      <span class="marca__nombre">Vitrina <em>Digital</em></span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a class="menu__enlace" href="#servicios">Servicios</a>
+      <a class="menu__enlace" href="#como-trabajamos">Cómo trabajamos</a>
+      <a class="menu__enlace menu__enlace--accion" href="#contacto">Hablemos</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- PORTADA + TRANSFORMACIÓN CONTROLADA POR EL SCROLL -->
+    <section class="portada" aria-labelledby="titular">
+      <div class="portada__texto">
+        <h1 id="titular" class="titular">Abre el segundo escaparate de tu negocio.</h1>
+        <p class="portada__descripcion">Creamos tu web y te ayudamos a aparecer en Google para que tus clientes puedan encontrarte, visitarte o escribirte.</p>
+        <div class="portada__acciones">
+          <a class="boton boton--principal" href="#contacto">Quiero una propuesta</a>
+          <a class="enlace-flecha" href="#inicio" data-ir-a-mitad>Ver cómo funciona</a>
+        </div>
+      </div>
+
+      <div class="escena" id="escena" data-fotogramas="96" data-mitad="72" data-ruta="frames">
+        <div class="escena__fija">
+          <img class="escena__poster" src="img/escaparate.webp" width="720" height="1280"
+               alt="Maqueta de una floristería con el rótulo FLORA, un toldo de rayas verdes y flores en jarrones azules en el escaparate. Proyecto de muestra.">
+          <canvas class="escena__lienzo" aria-hidden="true"></canvas>
+
+          <div class="escena__guia" aria-hidden="true">
+            <p class="escena__guia-titulo">Así cambia un negocio</p>
+            <ol class="escena__pasos">
+              <li data-paso="0">La tienda de siempre</li>
+              <li data-paso="1">Se abre a internet</li>
+              <li data-paso="2">Su escaparate digital</li>
+            </ol>
+            <span class="escena__barra"><span class="escena__barra-relleno"></span></span>
+          </div>
+          <p class="leyenda escena__leyenda">FLORA · Proyecto de muestra</p>
+        </div>
+      </div>
+
+      <figure class="portada__final">
+        <img src="img/catalogo.webp" width="720" height="1280" loading="lazy"
+             alt="La floristería FLORA convertida en una web: catálogo con una gerbera naranja, una cala blanca y un tulipán amarillo en jarrones azules, y un botón naranja de Abierto.">
+        <figcaption>Del escaparate de la calle a su web: el catálogo de FLORA, proyecto de muestra.</figcaption>
+      </figure>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="seccion servicios" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="contenedor">
+        <p class="antetitulo">Servicios</p>
+        <h2 id="servicios-titulo" class="titulo-seccion">Todo lo que un cliente necesita para encontrarte.</h2>
+
+        <div class="servicios__lista">
+          <div class="servicio">
+            <button class="servicio__boton" type="button" aria-expanded="true" aria-controls="vista-web" id="servicio-web">
+              <span class="servicio__numero" aria-hidden="true">01</span>
+              <span class="servicio__nombre">Tu primera web</span>
+              <span class="servicio__texto">Un sitio donde enseñar qué haces, cuánto ofreces y cómo contactar contigo.</span>
+            </button>
+            <div class="servicio__vista" id="vista-web" role="region" aria-labelledby="servicio-web">
+              <figure class="muestra muestra--web">
+                <div class="muestra--web__marco">
+                  <img src="img/catalogo.webp" width="720" height="1280" loading="lazy"
+                       alt="Ejemplo: web de la floristería FLORA con su catálogo de flores y un botón de Abierto.">
+                </div>
+                <figcaption class="leyenda">FLORA · Proyecto de muestra</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="servicio">
+            <button class="servicio__boton" type="button" aria-expanded="false" aria-controls="vista-google" id="servicio-google">
+              <span class="servicio__numero" aria-hidden="true">02</span>
+              <span class="servicio__nombre">Tu negocio en Google</span>
+              <span class="servicio__texto">Ponemos a punto tu ficha para que consultar tu horario, ver tus fotos y llegar a tu puerta sea fácil.</span>
+            </button>
+            <div class="servicio__vista" id="vista-google" role="region" aria-labelledby="servicio-google" hidden>
+              <figure class="muestra">
+                <div class="ficha" aria-label="Ficha ilustrativa de FLORA en un buscador">
+                  <img class="ficha__foto" src="img/escaparate.webp" width="720" height="1280" loading="lazy" alt="">
+                  <div class="ficha__cuerpo">
+                    <p class="ficha__nombre">FLORA</p>
+                    <p class="ficha__tipo">Floristería</p>
+                    <p class="ficha__estado"><span class="punto" aria-hidden="true"></span> Abierto ahora</p>
+                    <dl class="ficha__horario">
+                      <div><dt>Lunes a viernes</dt><dd>9:30–14:00 · 17:00–20:30</dd></div>
+                      <div><dt>Sábado</dt><dd>10:00–14:00</dd></div>
+                      <div><dt>Domingo</dt><dd>Cerrado</dd></div>
+                    </dl>
+                    <div class="ficha__acciones">
+                      <span class="ficha__boton ficha__boton--principal" aria-hidden="true">Cómo llegar</span>
+                      <span class="ficha__boton" aria-hidden="true">Llamar</span>
+                    </div>
+                  </div>
+                </div>
+                <figcaption class="leyenda">FLORA · Proyecto de muestra. Ficha ilustrativa.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="servicio">
+            <button class="servicio__boton" type="button" aria-expanded="false" aria-controls="vista-whatsapp" id="servicio-whatsapp">
+              <span class="servicio__numero" aria-hidden="true">03</span>
+              <span class="servicio__nombre">Contacto por WhatsApp</span>
+              <span class="servicio__texto">Facilitamos que alguien pase de ver tu negocio a preguntarte por un producto o pedir una cita.</span>
+            </button>
+            <div class="servicio__vista" id="vista-whatsapp" role="region" aria-labelledby="servicio-whatsapp" hidden>
+              <figure class="muestra">
+                <div class="chat" aria-label="Conversación de ejemplo con FLORA">
+                  <div class="chat__cabecera">
+                    <span class="chat__avatar" aria-hidden="true">F</span>
+                    <div>
+                      <p class="chat__nombre">FLORA</p>
+                      <p class="chat__sub">Cuenta de empresa</p>
+                    </div>
+                  </div>
+                  <div class="chat__cuerpo">
+                    <p class="chat__aviso">Escribiste desde la web de FLORA</p>
+                    <p class="burbuja">Hola, ¿tenéis ramos para recoger esta tarde?<span class="burbuja__hora">17:42</span></p>
+                  </div>
+                  <div class="chat__pie" aria-hidden="true"><span>Escribe un mensaje</span></div>
+                </div>
+                <figcaption class="leyenda">FLORA · Proyecto de muestra. Conversación de ejemplo.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS -->
+    <section class="seccion pasos" id="como-trabajamos" aria-labelledby="pasos-titulo">
+      <div class="contenedor">
+        <p class="antetitulo">Cómo trabajamos</p>
+        <h2 id="pasos-titulo" class="titulo-seccion">Tú conoces tu negocio. Nosotros lo llevamos a internet.</h2>
+        <ol class="pasos__lista">
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">1</span>
+            <h3 class="paso__titulo">Nos cuentas qué haces.</h3>
+            <p>Hablamos de tu negocio, tus clientes y lo que te gustaría conseguir.</p>
+          </li>
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">2</span>
+            <h3 class="paso__titulo">Damos forma a tu web.</h3>
+            <p>Preparamos el diseño con tus servicios, tus fotos y tu manera de trabajar. Lo revisas antes de publicar.</p>
+          </li>
+          <li class="paso">
+            <span class="paso__numero" aria-hidden="true">3</span>
+            <h3 class="paso__titulo">Abrimos tu escaparate.</h3>
+            <p>Publicamos la web y te enseñamos a usarla en el día a día.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor contacto__rejilla">
+        <div class="contacto__intro">
+          <p class="antetitulo antetitulo--claro">Hablemos</p>
+          <h2 id="contacto-titulo" class="titulo-seccion">¿Abrimos tu escaparate digital?</h2>
+          <p>Cuéntanos qué haces y te preparamos una propuesta para tu negocio.</p>
+          <a class="whatsapp" href="#" hidden data-whatsapp>Escríbenos por WhatsApp</a>
+        </div>
+
+        <form class="formulario" id="formulario" novalidate>
+          <div class="campo">
+            <label for="f-nombre">Nombre</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" required maxlength="80" aria-describedby="e-nombre">
+            <p class="campo__error" id="e-nombre" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="f-negocio">Nombre del negocio</label>
+            <input id="f-negocio" name="negocio" type="text" autocomplete="organization" required maxlength="120" aria-describedby="e-negocio">
+            <p class="campo__error" id="e-negocio" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="f-contacto">Correo electrónico o teléfono</label>
+            <input id="f-contacto" name="contacto" type="text" inputmode="email" autocomplete="email" required maxlength="120" aria-describedby="a-contacto e-contacto">
+            <p class="campo__ayuda" id="a-contacto">Te responderemos por la vía que nos indiques.</p>
+            <p class="campo__error" id="e-contacto" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="f-objetivo">¿Qué te gustaría conseguir? <span class="opcional">(opcional)</span></label>
+            <textarea id="f-objetivo" name="objetivo" rows="3" maxlength="1000"></textarea>
+          </div>
+          <div class="campo campo--oculto" aria-hidden="true">
+            <label for="f-web">No rellenes este campo</label>
+            <input id="f-web" name="web" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <p class="formulario__legal">
+            Usaremos tus datos solo para responder a tu solicitud y prepararte la propuesta. Puedes ejercer tus derechos de acceso, rectificación, supresión y oposición en cualquier momento. Más información en la <a href="privacidad.html">política de privacidad</a>.
+          </p>
+
+          <button class="boton boton--principal boton--ancho" type="submit">Pedir una propuesta</button>
+          <p class="formulario__estado" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="confirmacion" id="confirmacion" tabindex="-1" hidden>
+          <h3>Hemos recibido tu solicitud.</h3>
+          <p>Gracias. Te escribiremos en breve por la vía que nos has indicado.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__rejilla">
+      <p class="marca__nombre">Vitrina <em>Digital</em></p>
+      <p class="pie__nota">FLORA es un proyecto de muestra creado para enseñar nuestro trabajo; no es un cliente.</p>
+      <nav class="pie__enlaces" aria-label="Legal">
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
